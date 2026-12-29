@@ -4,7 +4,8 @@
 
 ## Phòng vận hành và trò chuyện
 
-- Khi sửa thân bài giữa chừng, câu mở và lời mời cuối được giữ riêng. Bản nháp email dùng lại bài vừa sửa.
+- Khi bật AI, ứng dụng viết riêng cho từng kênh, cảnh quay, tin trả lời và thư chăm khách. Khi sửa giữa chừng, phần thân đã sửa được dùng để soạn email. Có thể dùng thêm lượt AI để viết và kiểm tra.
+- Vào Duyệt để xem câu sáo, chỗ lặp hoặc thông tin cần đối chiếu. Bấm Viết lại nếu cần và kiểm tra bản nháp trước khi gửi.
 
 - [Mở Phòng vận hành trong trình duyệt](https://so-do-nhung-huou-viet.kh-ng-gian-l-7194.chatgpt.site/?phong=1). Trang 59 tập hợp 25 vai trò. Trang 60 đến 89 trình bày từng việc, điều kiện duyệt, vòng phản hồi và công cụ dùng chung. Mỗi nhánh có sáu thao tác, ví dụ và cách xử lý khi vướng.
 - Trong ứng dụng, vào **Từng phòng**, chọn một phòng và bấm **Trò chuyện** trên thẻ nhân viên. Hoặc mở **Sơ đồ công việc**, chọn đợt rồi bấm **Trò chuyện** tại bước cần hỏi. Đổi nhân viên và đợt ở đầu cửa sổ. Tin đang gõ được giữ trong phiên làm việc.
@@ -15,7 +16,7 @@
 
 ## Cài đặt
 
-**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.9/Nhung-Huou-Viet-1.25.9.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.9/Ban-giao-Nhung-Huou-Viet-1.25.9.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
+**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.10/Nhung-Huou-Viet-1.25.10.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.10/Ban-giao-Nhung-Huou-Viet-1.25.10.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
 
 1. Tải tệp EXE hoặc giải nén bộ ZIP rồi chạy tệp EXE bên trong.
 2. Cài cho tài khoản Windows hiện tại. Mở **Nhung Hươu Việt** từ màn hình chính.
