@@ -6,12 +6,14 @@
 
 - [Mở Phòng vận hành trong trình duyệt](https://so-do-nhung-huou-viet.kh-ng-gian-l-7194.chatgpt.site/?phong=1). Trang 59 tập hợp 25 vai trò. Trang 60 đến 89 trình bày từng việc, điều kiện duyệt, vòng phản hồi và công cụ dùng chung. Mỗi nhánh có sáu thao tác, ví dụ và cách xử lý khi vướng.
 - Trong ứng dụng, vào **Từng phòng**, chọn một phòng và bấm **Trò chuyện** trên thẻ nhân viên. Hoặc mở **Sơ đồ công việc**, chọn đợt rồi bấm **Trò chuyện** tại bước cần hỏi. Đổi nhân viên và đợt ở đầu cửa sổ. Tin đang gõ được giữ trong phiên làm việc.
-- Ba câu hỏi nhanh đọc trạng thái trên máy. Tin tự viết dùng AI đã kết nối. Bấm Enter để gửi hoặc Shift + Enter để xuống dòng. Chat không tự sửa, duyệt hoặc đăng bài. Chỉ trao đổi dữ liệu được phép dùng với dịch vụ AI.
+- Khi nhân viên đang làm, nhập yêu cầu như “Đổi tiêu đề thành Xem kỹ nhãn sản phẩm” hoặc “Tăng cảnh 1 lên 9 giây”. Bấm **Sửa và tiếp tục** để cập nhật bản đang làm. Nút màu cam cho biết thao tác khi nhấn Enter. Shift + Enter xuống dòng.
+- Để hỏi mà giữ nguyên kết quả, chọn **Chỉ hỏi**. Các câu hỏi nhanh đọc dữ liệu trên máy. Viết lại tự do cần kết nối AI. Chỉ trao đổi thông tin được phép gửi cho dịch vụ AI.
+- Khi chạy theo tuần, yêu cầu sửa áp dụng cho lượt đang chạy của nhân viên. Với sơ đồ, chọn đúng đợt để sửa cả bước đã có bản nháp. Ứng dụng chạy tiếp các bước liên quan. Chọn **Xem kết quả** để kiểm tra. Nếu cần sửa dữ liệu nguồn, hãy mở mục tương ứng. Chat không thay đổi bài đã chuyển, lịch đã lưu hoặc trạng thái duyệt và không tự gửi cho khách.
 - Khi đăng bài Facebook đã duyệt, ứng dụng tự chọn **Lúc khác** cho đúng gợi ý **Gọi ngay**. Nếu đã bấm Đăng, ứng dụng chờ kết quả. Khi cần xác minh hoặc chưa rõ bài đã lên chưa, mở Page đối chiếu trước khi thử lại.
 
 ## Cài đặt
 
-**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.7/Nhung-Huou-Viet-1.25.7.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.7/Ban-giao-Nhung-Huou-Viet-1.25.7.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
+**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.8/Nhung-Huou-Viet-1.25.8.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.8/Ban-giao-Nhung-Huou-Viet-1.25.8.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
 
 1. Tải tệp EXE hoặc giải nén bộ ZIP rồi chạy tệp EXE bên trong.
 2. Cài cho tài khoản Windows hiện tại. Mở **Nhung Hươu Việt** từ màn hình chính.
