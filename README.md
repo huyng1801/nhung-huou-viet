@@ -4,7 +4,7 @@
 
 ## Cài đặt
 
-**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.3/Nhung-Huou-Viet-1.25.3.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.3/Ban-giao-Nhung-Huou-Viet-1.25.3.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
+**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.4/Nhung-Huou-Viet-1.25.4.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.4/Ban-giao-Nhung-Huou-Viet-1.25.4.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
 
 1. Tải tệp EXE hoặc giải nén bộ ZIP rồi chạy tệp EXE bên trong.
 2. Cài cho tài khoản Windows hiện tại. Mở **Nhung Hươu Việt** từ màn hình chính.
@@ -41,3 +41,17 @@ Bộ cài Windows chưa có chữ ký nhà phát hành Authenticode. Có thể �
 3. Bổ sung dữ liệu còn thiếu rồi chạy lại. Xử lý ảnh lỗi, lịch trùng hoặc thay đổi từ nguồn trước khi chuyển kết quả.
 4. Mở Duyệt để kiểm tra bài và thư. Lưu lịch quay riêng. Việc chạy sơ đồ không tự gửi thư, đăng bài, gọi khách hoặc thu tiền.
 5. Dùng **Xuất biên bản nội bộ** để lưu kết quả từng bước và các mã đã chuyển. Giữ tệp này trong nhóm phụ trách vì có thể chứa thông tin nội bộ.
+
+### Nhập dữ liệu của doanh nghiệp
+
+Trong **Sơ đồ công việc**, chọn **Bổ sung dữ liệu** rồi **Lưu phiếu trống**. Mở phiếu bằng Edge hoặc Chrome, nhập từng nhóm hoặc dán các dòng từ Excel và tải JSON. Bộ ZIP cũng có phiếu trống và danh sách bàn giao PDF.
+
+- Trong **Bổ sung dữ liệu**, kiểm tra phiếu bài đã đăng trước, sau đó đến khách, lịch hẹn, kho và báo cáo email. Xác nhận khi số dòng khớp với dữ liệu nguồn.
+- Trong **Tin Fanpage**, kết nối Page hoặc nhập riêng tệp tin đến. Mỗi Page chỉ dùng một nguồn. Không chuyển khóa truy cập, mật khẩu, thông tin khách, tệp đã điền hay biên bản nội bộ qua GitHub.
+- Chọn **Tra gợi ý Google** nếu cần tham khảo từ khóa theo nhóm sản phẩm. Sau đó **Chạy cả 3 bộ phận** để cập nhật các bước liên quan. Số đo kinh doanh cần có dữ liệu thực tế.
+
+### Dữ liệu sẵn có
+
+Khi cài mới, mở Sơ đồ công việc để ứng dụng chuẩn bị các đợt theo 5 mã sản phẩm được phép soạn tự động. Khi nâng cấp, chọn **Nạp nội dung có sẵn** để bổ sung các mã còn thiếu và giữ nguyên đợt đang làm. Chọn **Chạy cả 3 bộ phận** để cập nhật một đợt cũ.
+
+Bộ cài có 8 sản phẩm, 29 ảnh, 182 tiêu đề bài kèm liên kết nguồn, 11 gợi ý tìm kiếm và sơ đồ 51 trang. Các bản nháp dùng dữ liệu sản phẩm trên máy. Bài đầy đủ trên website và tra cứu trực tuyến cần mạng. Hồ sơ khách, tồn thực tế, giá đã duyệt, lịch hẹn và dữ liệu giao dịch thuộc riêng từng đơn vị.
