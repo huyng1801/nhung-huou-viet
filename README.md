@@ -4,6 +4,10 @@
 
 ## Phòng vận hành và trò chuyện
 
+- Trong Sơ đồ công việc, bấm một ô để mở sáu thao tác con. Chọn một trang từ bản vẽ để đối chiếu dữ liệu và chạy các bước còn thiếu. Mục Đã chạy tính cả bản nháp và bước còn thiếu dữ liệu.
+- Mở Dò xu hướng, chọn thao tác 6 và ghi lý do chọn chủ đề. Ứng dụng cập nhật đến Tìm từ khóa. Bản đã chuyển duyệt vẫn giữ nguyên.
+- Ghi nhận thực tế lưu trên máy theo phiên bản kết quả. Việc duyệt, liên hệ khách và đối chiếu thanh toán vẫn cần người phụ trách.
+
 - Khi bật AI, ứng dụng viết riêng cho từng kênh, cảnh quay, tin trả lời và thư chăm khách. Khi sửa giữa chừng, phần thân đã sửa được dùng để soạn email. Có thể dùng thêm lượt AI để viết và kiểm tra.
 - Vào Duyệt để xem câu sáo, chỗ lặp hoặc thông tin cần đối chiếu. Bấm Viết lại nếu cần và kiểm tra bản nháp trước khi gửi.
 
@@ -16,7 +20,7 @@
 
 ## Cài đặt
 
-**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.10/Nhung-Huou-Viet-1.25.10.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.10/Ban-giao-Nhung-Huou-Viet-1.25.10.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
+**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.11/Nhung-Huou-Viet-1.25.11.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.11/Ban-giao-Nhung-Huou-Viet-1.25.11.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
 
 1. Tải tệp EXE hoặc giải nén bộ ZIP rồi chạy tệp EXE bên trong.
 2. Cài cho tài khoản Windows hiện tại. Mở **Nhung Hươu Việt** từ màn hình chính.
