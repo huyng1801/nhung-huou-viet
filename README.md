@@ -2,9 +2,16 @@
 
 Ứng dụng Windows dành cho nhóm vận hành, nội dung và chăm sóc khách hàng.
 
+## Phòng vận hành và trò chuyện
+
+- [Mở Phòng vận hành trong trình duyệt](https://so-do-nhung-huou-viet.kh-ng-gian-l-7194.chatgpt.site/?phong=1). Trang 59 tập hợp 25 vai trò. Trang 60 đến 89 trình bày từng việc, điều kiện duyệt, vòng phản hồi và công cụ dùng chung. Mỗi nhánh có sáu thao tác, ví dụ và cách xử lý khi vướng.
+- Trong ứng dụng, vào **Từng phòng**, chọn một phòng và bấm **Trò chuyện** trên thẻ nhân viên. Hoặc mở **Sơ đồ công việc**, chọn đợt rồi bấm **Trò chuyện** tại bước cần hỏi. Đổi nhân viên và đợt ở đầu cửa sổ. Tin đang gõ được giữ trong phiên làm việc.
+- Ba câu hỏi nhanh đọc trạng thái trên máy. Tin tự viết dùng AI đã kết nối. Bấm Enter để gửi hoặc Shift + Enter để xuống dòng. Chat không tự sửa, duyệt hoặc đăng bài. Chỉ trao đổi dữ liệu được phép dùng với dịch vụ AI.
+- Khi đăng bài Facebook đã duyệt, ứng dụng tự chọn **Lúc khác** cho đúng gợi ý **Gọi ngay**. Nếu đã bấm Đăng, ứng dụng chờ kết quả. Khi cần xác minh hoặc chưa rõ bài đã lên chưa, mở Page đối chiếu trước khi thử lại.
+
 ## Cài đặt
 
-**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.6/Nhung-Huou-Viet-1.25.6.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.6/Ban-giao-Nhung-Huou-Viet-1.25.6.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
+**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.7/Nhung-Huou-Viet-1.25.7.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.7/Ban-giao-Nhung-Huou-Viet-1.25.7.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
 
 1. Tải tệp EXE hoặc giải nén bộ ZIP rồi chạy tệp EXE bên trong.
 2. Cài cho tài khoản Windows hiện tại. Mở **Nhung Hươu Việt** từ màn hình chính.
@@ -20,9 +27,9 @@ Tại trang **Nhung Hươu Việt**, bấm **Kiểm tra bản mới** rồi ch�
 
 ## Sơ đồ vận hành
 
-[Xem tổng quan](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.png) · [Tải PDF 58 trang](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.pdf) · [Tải tệp draw.io để sửa](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.drawio)
+[Xem tổng quan](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.png) · [Tải PDF 89 trang](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.pdf) · [Tải tệp draw.io để sửa](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.drawio)
 
-- Trong app, chọn **Bản vẽ và chia sẻ** để xem 58 trang ngay cả khi không có mạng. Chọn trang 12 để xem bài nháp và hướng dẫn quay bốn cảnh.
+- Trong app, chọn **Bản vẽ và chia sẻ** để xem 89 trang ngay cả khi không có mạng. Chọn trang 12 để xem bài nháp và hướng dẫn quay bốn cảnh.
 - Khi nhận được link sửa mới, bạn có thể mở trực tiếp trên trình duyệt. Nhấp đúp vào ô, sửa chữ rồi nhấn Enter. Đợi dòng **Đã lưu bản chung** trước khi đóng. Bản tải về máy lưu riêng.
 - Bấm vào ô để đi theo nhánh. Trang 15 đến 51 hướng dẫn 37 bước. Trang 52 dẫn tới sáu nhóm phiếu ở trang 53 đến 58. Chọn **Mở phiếu nhập** hoặc **Tin Fanpage** để làm tiếp trong ứng dụng.
 - Để sửa tệp riêng, mở bản draw.io đã tải trong [diagrams.net](https://app.diagrams.net/).
@@ -56,4 +63,4 @@ Trong **Sơ đồ công việc**, chọn **Bổ sung dữ liệu** rồi **Lưu 
 
 Khi cài mới, mở Sơ đồ công việc để ứng dụng chuẩn bị các đợt theo 5 mã sản phẩm được phép soạn tự động. Khi nâng cấp, chọn **Nạp nội dung có sẵn** để bổ sung các mã còn thiếu và giữ nguyên đợt đang làm. Chọn **Chạy cả 3 bộ phận** để cập nhật một đợt cũ.
 
-Bộ cài có 8 sản phẩm, 29 ảnh, 182 tiêu đề bài kèm liên kết nguồn, 11 gợi ý tìm kiếm và sơ đồ 58 trang. Các bản nháp dùng dữ liệu sản phẩm trên máy. Bài đầy đủ trên website và tra cứu trực tuyến cần mạng. Hồ sơ khách, tồn thực tế, giá đã duyệt, lịch hẹn và dữ liệu giao dịch thuộc riêng từng đơn vị.
+Bộ cài có 8 sản phẩm, 29 ảnh, 182 tiêu đề bài kèm liên kết nguồn, 11 gợi ý tìm kiếm và sơ đồ 89 trang. Các bản nháp dùng dữ liệu sản phẩm trên máy. Bài đầy đủ trên website và tra cứu trực tuyến cần mạng. Hồ sơ khách, tồn thực tế, giá đã duyệt, lịch hẹn và dữ liệu giao dịch thuộc riêng từng đơn vị.
