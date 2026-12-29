@@ -4,7 +4,7 @@
 
 ## Cài đặt
 
-**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.5/Nhung-Huou-Viet-1.25.5.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.5/Ban-giao-Nhung-Huou-Viet-1.25.5.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
+**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.6/Nhung-Huou-Viet-1.25.6.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.6/Ban-giao-Nhung-Huou-Viet-1.25.6.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
 
 1. Tải tệp EXE hoặc giải nén bộ ZIP rồi chạy tệp EXE bên trong.
 2. Cài cho tài khoản Windows hiện tại. Mở **Nhung Hươu Việt** từ màn hình chính.
@@ -23,9 +23,10 @@ Tại trang **Nhung Hươu Việt**, bấm **Kiểm tra bản mới** rồi ch�
 [Xem tổng quan](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.png) · [Tải PDF 58 trang](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.pdf) · [Tải tệp draw.io để sửa](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.drawio)
 
 - Trong app, chọn **Bản vẽ và chia sẻ** để xem 58 trang ngay cả khi không có mạng. Chọn trang 12 để xem bài nháp và hướng dẫn quay bốn cảnh.
+- Khi nhận được link sửa mới, bạn có thể mở trực tiếp trên trình duyệt. Nhấp đúp vào ô, sửa chữ rồi nhấn Enter. Đợi dòng **Đã lưu bản chung** trước khi đóng. Bản tải về máy lưu riêng.
 - Bấm vào ô để đi theo nhánh. Trang 15 đến 51 hướng dẫn 37 bước. Trang 52 dẫn tới sáu nhóm phiếu ở trang 53 đến 58. Chọn **Mở phiếu nhập** hoặc **Tin Fanpage** để làm tiếp trong ứng dụng.
 - Để sửa tệp riêng, mở bản draw.io đã tải trong [diagrams.net](https://app.diagrams.net/).
-- Để sửa chung, dùng link do người quản lý gửi riêng. Trong **Bản vẽ và chia sẻ**, chọn **Thêm link**, dán đường dẫn và bấm **Lưu link**. Nếu vùng vẽ trên CryptPad trống, chọn **Theme** rồi chọn **Classic**.
+- Để sửa chung, dùng link do người quản lý gửi riêng. Trong **Bản vẽ và chia sẻ**, chọn **Thêm link**, dán đường dẫn và bấm **Lưu link**. Chọn **Mở bản dùng chung** để chỉnh sửa trên trình duyệt.
 - Chỉnh sửa bản vẽ không thay đổi quy trình chạy trong ứng dụng.
 
 ## Thử quy trình
