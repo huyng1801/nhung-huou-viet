@@ -4,7 +4,7 @@
 
 ## Cài đặt
 
-**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.4/Nhung-Huou-Viet-1.25.4.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.4/Ban-giao-Nhung-Huou-Viet-1.25.4.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
+**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.5/Nhung-Huou-Viet-1.25.5.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.5/Ban-giao-Nhung-Huou-Viet-1.25.5.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
 
 1. Tải tệp EXE hoặc giải nén bộ ZIP rồi chạy tệp EXE bên trong.
 2. Cài cho tài khoản Windows hiện tại. Mở **Nhung Hươu Việt** từ màn hình chính.
@@ -20,9 +20,10 @@ Tại trang **Nhung Hươu Việt**, bấm **Kiểm tra bản mới** rồi ch�
 
 ## Sơ đồ vận hành
 
-[Xem tổng quan](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.png) · [Tải PDF 51 trang](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.pdf) · [Tải tệp draw.io để sửa](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.drawio)
+[Xem tổng quan](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.png) · [Tải PDF 58 trang](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.pdf) · [Tải tệp draw.io để sửa](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.drawio)
 
-- Trong app, chọn **Bản vẽ và chia sẻ** để xem 51 trang ngay cả khi không có mạng. Chọn trang 12 để xem bài nháp và hướng dẫn quay bốn cảnh.
+- Trong app, chọn **Bản vẽ và chia sẻ** để xem 58 trang ngay cả khi không có mạng. Chọn trang 12 để xem bài nháp và hướng dẫn quay bốn cảnh.
+- Bấm vào ô để đi theo nhánh. Trang 15 đến 51 hướng dẫn 37 bước. Trang 52 dẫn tới sáu nhóm phiếu ở trang 53 đến 58. Chọn **Mở phiếu nhập** hoặc **Tin Fanpage** để làm tiếp trong ứng dụng.
 - Để sửa tệp riêng, mở bản draw.io đã tải trong [diagrams.net](https://app.diagrams.net/).
 - Để sửa chung, dùng link do người quản lý gửi riêng. Trong **Bản vẽ và chia sẻ**, chọn **Thêm link**, dán đường dẫn và bấm **Lưu link**. Nếu vùng vẽ trên CryptPad trống, chọn **Theme** rồi chọn **Classic**.
 - Chỉnh sửa bản vẽ không thay đổi quy trình chạy trong ứng dụng.
@@ -54,4 +55,4 @@ Trong **Sơ đồ công việc**, chọn **Bổ sung dữ liệu** rồi **Lưu 
 
 Khi cài mới, mở Sơ đồ công việc để ứng dụng chuẩn bị các đợt theo 5 mã sản phẩm được phép soạn tự động. Khi nâng cấp, chọn **Nạp nội dung có sẵn** để bổ sung các mã còn thiếu và giữ nguyên đợt đang làm. Chọn **Chạy cả 3 bộ phận** để cập nhật một đợt cũ.
 
-Bộ cài có 8 sản phẩm, 29 ảnh, 182 tiêu đề bài kèm liên kết nguồn, 11 gợi ý tìm kiếm và sơ đồ 51 trang. Các bản nháp dùng dữ liệu sản phẩm trên máy. Bài đầy đủ trên website và tra cứu trực tuyến cần mạng. Hồ sơ khách, tồn thực tế, giá đã duyệt, lịch hẹn và dữ liệu giao dịch thuộc riêng từng đơn vị.
+Bộ cài có 8 sản phẩm, 29 ảnh, 182 tiêu đề bài kèm liên kết nguồn, 11 gợi ý tìm kiếm và sơ đồ 58 trang. Các bản nháp dùng dữ liệu sản phẩm trên máy. Bài đầy đủ trên website và tra cứu trực tuyến cần mạng. Hồ sơ khách, tồn thực tế, giá đã duyệt, lịch hẹn và dữ liệu giao dịch thuộc riêng từng đơn vị.
