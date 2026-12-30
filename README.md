@@ -2,6 +2,16 @@
 
 Ứng dụng Windows dành cho nhóm vận hành, nội dung và chăm sóc khách hàng.
 
+## Nhận video từ điện thoại và chat sửa kịch bản
+ 
+ 1. Kết nối máy tính và điện thoại với cùng mạng Wi-Fi riêng. Vào **Làm video**, chọn **Nhận qua QR**. Dùng camera điện thoại quét mã và mở liên kết.
+ 2. Chọn clip, ảnh hoặc quay mới. Giữ trang mở đến khi báo **Đã vào kho**. Nếu mạng bị ngắt, mở lại trang và chọn đúng tệp trong phiên cũ. Với video khó đọc, hãy xuất lại thành MP4 H.264.
+ 3. Đánh dấu các cảnh cần dùng. Bấm **Lên trước** để đổi thứ tự, sau đó bấm **Dựng nhanh**. Xem và tải MP4 ngay trên điện thoại.
+ 4. Muốn dùng AI, chọn sản phẩm trên máy tính, bấm **Cho điện thoại dùng AI** và xác nhận. Sau khi dựng, vào **Kịch bản và ghi chú**, chọn toàn bộ hoặc chỉ một cảnh, nhập lời dặn rồi bấm **Gửi và dựng lại**. Mỗi lần sửa dùng thêm lượt AI. Ảnh thu nhỏ, thông tin sản phẩm, nội dung cảnh và ghi chú gần đây được gửi đến AI đã cấu hình.
+ 5. Trên máy tính, chọn **Mở để chỉnh sửa**. Ở **Chat sửa kịch bản**, chọn **Gửi và sửa kịch bản** để xem trước hoặc **Sửa bằng AI và dựng lại**. Có thể hoàn tác. Bấm **Gửi về điện thoại** để chia sẻ bản MP4 đã sửa.
+ 
+ Liên kết dùng HTTP trong mạng nội bộ. Người có mã và cùng mạng có thể xem kịch bản, ghi chú và video của phiên. Giữ mã riêng, tải bản cần giữ rồi bấm **Tắt nhận** khi xong. Mã hết hạn sau 12 giờ. Đổi mã sẽ ngắt lượt gửi dở. Các clip đã nhập vẫn ở máy tính.
+
 ## Chỉnh sơ đồ công việc
 
 1. Mở **Sơ đồ công việc**, bấm **Chỉnh sơ đồ** và chọn bộ phận. Kéo từng ô, đổi tên hoặc chỉnh hướng dẫn trong **Sửa sáu thao tác**.
@@ -35,7 +45,7 @@
 
 ## Cài đặt
 
-**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.13/Nhung-Huou-Viet-1.25.13.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.13/Ban-giao-Nhung-Huou-Viet-1.25.13.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
+**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.14/Nhung-Huou-Viet-1.25.14.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.14/Ban-giao-Nhung-Huou-Viet-1.25.14.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
 
 1. Tải tệp EXE hoặc giải nén bộ ZIP rồi chạy tệp EXE bên trong.
 2. Cài cho tài khoản Windows hiện tại. Mở **Nhung Hươu Việt** từ màn hình chính.
