@@ -2,6 +2,14 @@
 
 Ứng dụng Windows dành cho nhóm vận hành, nội dung và chăm sóc khách hàng.
 
+## Chỉnh sơ đồ công việc
+
+1. Mở **Sơ đồ công việc**, bấm **Chỉnh sơ đồ** và chọn bộ phận. Kéo từng ô, đổi tên hoặc chỉnh hướng dẫn trong **Sửa sáu thao tác**.
+2. Chọn ô đầu, thêm bước xác nhận và đặt tên. Bấm **Nối từ ô này**, rồi chọn ô phải đợi. Khi quy trình dừng, ghi kết quả thực tế và bấm **Xác nhận và tiếp tục**.
+3. Bấm **Xem và lưu**, nhập tên người sửa và lý do. **Lịch sử sửa** giữ 20 bản mới nhất. Thay đổi điều kiện làm các bước liên quan cần chạy lại.
+4. **Gửi qua Telegram** chuẩn bị bản tóm tắt và tệp JSON. Dán tin, đính kèm tệp và kiểm tra nơi nhận trong Telegram. Nếu có bot riêng, có thể bật tự gửi tệp và tóm tắt trong **Cài đặt Telegram**. Chỉ nhập khóa bot trên máy được phép. Không ghi dữ liệu khách vào các ô chia sẻ.
+5. Nhận tệp từ đội hỗ trợ, chọn **Chỉnh sơ đồ**, **Nhập bản sửa**. Xem trước các thay đổi rồi mới lưu. Nhập tệp chỉ thay cấu hình sơ đồ. Tính năng phần mềm mới vẫn được phát hành qua bản cập nhật.
+
 ## Dựng từ clip quay sẵn
  
  1. Vào **Làm video**, chọn video trên máy hoặc kéo vào kho. Chọn theo thứ tự bạn muốn kể. Kho giữ tối đa 50 clip.
@@ -27,7 +35,7 @@
 
 ## Cài đặt
 
-**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.12/Nhung-Huou-Viet-1.25.12.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.12/Ban-giao-Nhung-Huou-Viet-1.25.12.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
+**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.13/Nhung-Huou-Viet-1.25.13.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.13/Ban-giao-Nhung-Huou-Viet-1.25.13.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
 
 1. Tải tệp EXE hoặc giải nén bộ ZIP rồi chạy tệp EXE bên trong.
 2. Cài cho tài khoản Windows hiện tại. Mở **Nhung Hươu Việt** từ màn hình chính.
