@@ -2,6 +2,13 @@
 
 Ứng dụng Windows dành cho nhóm vận hành, nội dung và chăm sóc khách hàng.
 
+## Dựng từ clip quay sẵn
+ 
+ 1. Vào **Làm video**, chọn video trên máy hoặc kéo vào kho. Chọn theo thứ tự bạn muốn kể. Kho giữ tối đa 50 clip.
+ 2. Chọn sản phẩm, khung hình và độ dài tối đa 120 giây. **Dựng nhanh** chọn đoạn và ghép trên máy. **Dựng bằng AI** dùng ảnh thu nhỏ, dữ kiện sản phẩm, đề bài và lời từng cảnh để chọn câu mở, viết lời và soát nội dung. Chỉ dùng với hình ảnh được phép gửi cho dịch vụ AI. Mỗi lần dựng hoặc sửa có thể dùng thêm lượt.
+ 3. Xem lại từng cảnh, chỉnh điểm cắt, kéo để đổi thứ tự hoặc yêu cầu AI sửa. Bạn có thể dùng tiếng gốc, giọng đọc đã cài, nhạc của bạn và xuất phụ đề SRT. Đọc lại phụ đề để sửa chỗ nghe nhầm. Giữ bản gốc trên máy.
+ 4. Chọn **Lưu MP4** hoặc **Chuyển sang Duyệt** sau khi kiểm tra. Ứng dụng giữ bài chờ duyệt. Nếu muốn làm nhiều video, chọn từ hai clip, đặt số video rồi chọn thư mục. Mỗi clip chỉ dùng trong một nhóm. Tối đa 10 video một lượt.
+
 ## Phòng vận hành và trò chuyện
 
 - Trong Sơ đồ công việc, bấm một ô để mở sáu thao tác con. Chọn một trang từ bản vẽ để đối chiếu dữ liệu và chạy các bước còn thiếu. Mục Đã chạy tính cả bản nháp và bước còn thiếu dữ liệu.
@@ -20,7 +27,7 @@
 
 ## Cài đặt
 
-**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.11/Nhung-Huou-Viet-1.25.11.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.11/Ban-giao-Nhung-Huou-Viet-1.25.11.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
+**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.12/Nhung-Huou-Viet-1.25.12.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.12/Ban-giao-Nhung-Huou-Viet-1.25.12.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
 
 1. Tải tệp EXE hoặc giải nén bộ ZIP rồi chạy tệp EXE bên trong.
 2. Cài cho tài khoản Windows hiện tại. Mở **Nhung Hươu Việt** từ màn hình chính.
