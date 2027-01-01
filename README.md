@@ -71,7 +71,7 @@
 - Khi bật AI, ứng dụng viết riêng cho từng kênh, cảnh quay, tin trả lời và thư chăm khách. Khi sửa giữa chừng, phần thân đã sửa được dùng để soạn email. Có thể dùng thêm lượt AI để viết và kiểm tra.
 - Vào Duyệt để xem câu sáo, chỗ lặp hoặc thông tin cần đối chiếu. Bấm Viết lại nếu cần và kiểm tra bản nháp trước khi gửi.
 
-- [Mở Phòng vận hành trong trình duyệt](https://so-do-nhung-huou-viet.kh-ng-gian-l-7194.chatgpt.site/?phong=1). Trang 59 tập hợp 25 vai trò. Trang 60 đến 89 trình bày từng việc, điều kiện duyệt, vòng phản hồi và công cụ dùng chung. Mỗi nhánh có sáu thao tác, ví dụ và cách xử lý khi vướng.
+- Trang 59 tập hợp 25 vai trò. Trang 60 đến 89 trình bày từng việc, điều kiện duyệt, vòng phản hồi và công cụ dùng chung. Mỗi nhánh có sáu thao tác, ví dụ và cách xử lý khi vướng.
 - Trong ứng dụng, vào **Từng phòng**, chọn một phòng và bấm **Trò chuyện** trên thẻ nhân viên. Hoặc mở **Sơ đồ công việc**, chọn đợt rồi bấm **Trò chuyện** tại bước cần hỏi. Đổi nhân viên và đợt ở đầu cửa sổ. Tin đang gõ được giữ trong phiên làm việc.
 - Khi nhân viên đang làm, nhập yêu cầu như “Đổi tiêu đề thành Xem kỹ nhãn sản phẩm” hoặc “Tăng cảnh 1 lên 9 giây”. Bấm **Sửa và tiếp tục** để cập nhật bản đang làm. Nút màu cam cho biết thao tác khi nhấn Enter. Shift + Enter xuống dòng.
 - Để hỏi mà giữ nguyên kết quả, chọn **Chỉ hỏi**. Các câu hỏi nhanh đọc dữ liệu trên máy. Viết lại tự do cần kết nối AI. Chỉ trao đổi thông tin được phép gửi cho dịch vụ AI.
