@@ -2,7 +2,33 @@
 
 Ứng dụng Windows dành cho nhóm vận hành, nội dung và chăm sóc khách hàng.
 
-## Phòng dựng video
+## Mới trong 1.26.0
+
+- **Tin và comment:** xem tin nhắn và comment dưới bài của trang, câu chưa trả lời lên trước, nhờ AI soạn sẵn câu trả lời.
+- **Thông tin khách:** gom những người đã nhắn hoặc comment vào trang, lưu vào Sổ khách hoặc tải bảng mở bằng Excel.
+- **Vlog:** bấm **Xếp vlog** để giữ trọn clip và tiếng thật theo thứ tự, tối đa 5 phút.
+- **Thu giọng thật:** chọn cảnh, bấm **Thu giọng thật**, đọc theo hình rồi bấm **Thu xong**.
+- **Seeding:** soạn lời nhờ cho nhân viên, cộng tác viên, khách quen dùng tài khoản thật của họ, rồi nhắc trả lời comment.
+- **Đơn, kho, khách cũ:** ghi số lượng và số còn nợ ngay trong đơn, tự trừ kho, nhập số tồn nhiều món một lượt, nhắc khách nên hỏi thăm.
+- Muốn đọc comment, khoá Page cần thêm quyền `pages_read_user_content`.
+
+## Mới trong 1.25.18: gửi video từ điện thoại qua mã QR
+
+- Sửa lỗi gửi video từ iPhone, tệp tới máy tính nhưng không mở được.
+- Gửi nhanh hơn, nhất là khi gửi nhiều clip một lần.
+- Các clip vào kho đúng thứ tự đã chọn trên điện thoại.
+- Wi-Fi chập chờn thì tự nối lại và chỉ gửi tiếp phần còn thiếu.
+- Nhận được cả tệp có tên lạ hoặc thiếu đuôi. Tệp nào không nhận được thì máy tính hiện rõ lý do.
+- Ảnh HEIC trong mục Tệp chưa dùng được. Hãy chọn ảnh bằng nút **Chọn video hoặc ảnh**.
+- Nếu máy tính không đọc được video iPhone, vào Cài đặt, Camera, Định dạng, chọn **Tương thích nhất** rồi quay lại clip.
+
+## Chọn video và xem công việc trong phòng 3D
+ 
+ - Trong **Làm video**, chọn clip và bấm **Dựng nhanh** hoặc **Dựng bằng AI**. Mỗi lần dựng một video, phần mềm tạo ba bản từ cùng kịch bản và âm thanh. Chọn **Theo cảnh**, **Cận cảnh** hoặc **Lia ngang** để xem, sau đó bấm **Tải về MP4**. Nếu dựng trên điện thoại qua QR, chọn bản ngay trên màn hình điện thoại rồi tải trước khi đóng phiên. Dựng theo lô vẫn xuất một tệp cho mỗi nhóm clip.
+ - Mở **Văn phòng 3D**, chọn phòng, mở danh sách bước rồi bấm một bước để xem chi tiết trên sơ đồ. Chọn **Sơ đồ công việc** để xem các bước liên quan.
+ - Trong **Cầm page**, chọn nhân viên và bấm **Đăng nhập Facebook riêng**. Tự đăng nhập đúng tài khoản trên Facebook, chọn Trang mình quản lý rồi bấm **Chạy thử**. Nhân viên chỉ soạn thử. Kiểm tra lại các Trang nhận bài trước khi duyệt.
+ 
+ ## Phòng dựng video
  
  1. Vào **Làm video** rồi chọn **Mở kho clip** hoặc **Nhận qua QR**. Khi đã quét mã, bấm **Thu gọn** để tiếp tục nhận tệp trong lúc chỉnh video.
  2. Chọn clip ở bên trái, đặt tỉ lệ khung hình trên màn xem, chọn sản phẩm và nhập yêu cầu bên phải. Chọn **Dựng nhanh** hoặc **Dựng bằng AI**.
@@ -32,7 +58,7 @@
 ## Dựng từ clip quay sẵn
  
  1. Vào **Làm video**, chọn video trên máy hoặc kéo vào kho. Chọn theo thứ tự bạn muốn kể. Kho giữ tối đa 50 clip.
- 2. Chọn sản phẩm, khung hình và độ dài tối đa 120 giây. **Dựng nhanh** chọn đoạn và ghép trên máy. **Dựng bằng AI** dùng ảnh thu nhỏ, dữ kiện sản phẩm, đề bài và lời từng cảnh để chọn câu mở, viết lời và soát nội dung. Chỉ dùng với hình ảnh được phép gửi cho dịch vụ AI. Mỗi lần dựng hoặc sửa có thể dùng thêm lượt.
+ 2. Chọn sản phẩm, khung hình và độ dài tối đa 5 phút. **Dựng nhanh** chọn đoạn và ghép trên máy. **Dựng bằng AI** dùng ảnh thu nhỏ, dữ kiện sản phẩm, đề bài và lời từng cảnh để chọn câu mở, viết lời và soát nội dung. Chỉ dùng với hình ảnh được phép gửi cho dịch vụ AI. Mỗi lần dựng hoặc sửa có thể dùng thêm lượt.
  3. Xem lại từng cảnh, chỉnh điểm cắt, kéo để đổi thứ tự hoặc yêu cầu AI sửa. Bạn có thể dùng tiếng gốc, giọng đọc đã cài, nhạc của bạn và xuất phụ đề SRT. Đọc lại phụ đề để sửa chỗ nghe nhầm. Giữ bản gốc trên máy.
  4. Chọn **Lưu MP4** hoặc **Chuyển sang Duyệt** sau khi kiểm tra. Ứng dụng giữ bài chờ duyệt. Nếu muốn làm nhiều video, chọn từ hai clip, đặt số video rồi chọn thư mục. Mỗi clip chỉ dùng trong một nhóm. Tối đa 10 video một lượt.
 
@@ -54,7 +80,7 @@
 
 ## Cài đặt
 
-**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.15/Nhung-Huou-Viet-1.25.15.exe)** · [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.25.15/Ban-giao-Nhung-Huou-Viet-1.25.15.zip) · [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
+**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.26.0/Nhung-Huou-Viet-1.26.0.exe)** | [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.26.0/Ban-giao-Nhung-Huou-Viet-1.26.0.zip) | [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
 
 1. Tải tệp EXE hoặc giải nén bộ ZIP rồi chạy tệp EXE bên trong.
 2. Cài cho tài khoản Windows hiện tại. Mở **Nhung Hươu Việt** từ màn hình chính.
@@ -70,11 +96,11 @@ Tại trang **Nhung Hươu Việt**, bấm **Kiểm tra bản mới** rồi ch�
 
 ## Sơ đồ vận hành
 
-[Xem tổng quan](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.png) · [Tải PDF 89 trang](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.pdf) · [Tải tệp draw.io để sửa](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.drawio)
+[Xem tổng quan](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.png) | [Tải PDF 89 trang](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.pdf) | [Tải tệp draw.io để sửa](https://github.com/huyng1801/nhung-huou-viet/releases/latest/download/So-do-Nhung-Huou-Viet.drawio)
 
 - Trong app, chọn **Bản vẽ và chia sẻ** để xem 89 trang ngay cả khi không có mạng. Chọn trang 12 để xem bài nháp và hướng dẫn quay bốn cảnh.
 - Khi nhận được link sửa mới, bạn có thể mở trực tiếp trên trình duyệt. Nhấp đúp vào ô, sửa chữ rồi nhấn Enter. Đợi dòng **Đã lưu bản chung** trước khi đóng. Bản tải về máy lưu riêng.
-- Bấm vào ô để đi theo nhánh. Trang 15 đến 51 hướng dẫn 37 bước. Trang 52 dẫn tới sáu nhóm phiếu ở trang 53 đến 58. Chọn **Mở phiếu nhập** hoặc **Tin Fanpage** để làm tiếp trong ứng dụng.
+- Bấm vào ô để đi theo nhánh. Trang 15 đến 51 hướng dẫn 37 bước. Trang 52 dẫn tới sáu nhóm phiếu ở trang 53 đến 58. Chọn **Mở phiếu nhập** hoặc **Tin và comment** để làm tiếp trong ứng dụng.
 - Để sửa tệp riêng, mở bản draw.io đã tải trong [diagrams.net](https://app.diagrams.net/).
 - Để sửa chung, dùng link do người quản lý gửi riêng. Trong **Bản vẽ và chia sẻ**, chọn **Thêm link**, dán đường dẫn và bấm **Lưu link**. Chọn **Mở bản dùng chung** để chỉnh sửa trên trình duyệt.
 - Chỉnh sửa bản vẽ không thay đổi quy trình chạy trong ứng dụng.
@@ -99,7 +125,7 @@ Bộ cài Windows chưa có chữ ký nhà phát hành Authenticode. Có thể �
 Trong **Sơ đồ công việc**, chọn **Bổ sung dữ liệu** rồi **Lưu phiếu trống**. Mở phiếu bằng Edge hoặc Chrome, nhập từng nhóm hoặc dán các dòng từ Excel và tải JSON. Bộ ZIP cũng có phiếu trống và danh sách bàn giao PDF.
 
 - Trong **Bổ sung dữ liệu**, kiểm tra phiếu bài đã đăng trước, sau đó đến khách, lịch hẹn, kho và báo cáo email. Xác nhận khi số dòng khớp với dữ liệu nguồn.
-- Trong **Tin Fanpage**, kết nối Page hoặc nhập riêng tệp tin đến. Mỗi Page chỉ dùng một nguồn. Không chuyển khóa truy cập, mật khẩu, thông tin khách, tệp đã điền hay biên bản nội bộ qua GitHub.
+- Trong **Tin và comment**, kết nối Page hoặc nhập riêng tệp tin đến. Mỗi Page chỉ dùng một nguồn. Không chuyển khóa truy cập, mật khẩu, thông tin khách, tệp đã điền hay biên bản nội bộ qua GitHub.
 - Chọn **Tra gợi ý Google** nếu cần tham khảo từ khóa theo nhóm sản phẩm. Sau đó **Chạy cả 3 bộ phận** để cập nhật các bước liên quan. Số đo kinh doanh cần có dữ liệu thực tế.
 
 ### Dữ liệu sẵn có
