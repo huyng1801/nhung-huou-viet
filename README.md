@@ -2,6 +2,14 @@
 
 Ứng dụng Windows dành cho nhóm vận hành, nội dung và chăm sóc khách hàng.
 
+## Mới trong 1.26.1: trang Seeding
+
+- Trang của tiệm có ba comment gợi chuyện cho mỗi bài, tới giờ thì phần mềm nhắc. Bạn chép rồi tự đăng.
+- **Nhờ AI soạn theo bài** viết ba comment đó, kèm một câu gợi chuyện để nhân viên, cộng tác viên và khách quen tự kể.
+- Báo trước các câu dễ phạm chính sách Facebook, như đổi quà lấy like hay kéo like, tag bạn bè.
+- Mỗi bài hiện số người đã comment và số câu chưa trả lời. Cần kết nối Page có quyền `pages_read_user_content`.
+- Ai đã được nhờ 3 bài trong 7 ngày thì không tự chọn nữa.
+
 ## Mới trong 1.26.0
 
 - **Tin và comment:** xem tin nhắn và comment dưới bài của trang, câu chưa trả lời lên trước, nhờ AI soạn sẵn câu trả lời.
@@ -80,7 +88,7 @@
 
 ## Cài đặt
 
-**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.26.0/Nhung-Huou-Viet-1.26.0.exe)** | [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.26.0/Ban-giao-Nhung-Huou-Viet-1.26.0.zip) | [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
+**[Tải bộ cài Windows 64-bit](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.26.1/Nhung-Huou-Viet-1.26.1.exe)** | [Tải trọn bộ ZIP](https://github.com/huyng1801/nhung-huou-viet/releases/download/v1.26.1/Ban-giao-Nhung-Huou-Viet-1.26.1.zip) | [Các bản phát hành](https://github.com/huyng1801/nhung-huou-viet/releases/latest)
 
 1. Tải tệp EXE hoặc giải nén bộ ZIP rồi chạy tệp EXE bên trong.
 2. Cài cho tài khoản Windows hiện tại. Mở **Nhung Hươu Việt** từ màn hình chính.
